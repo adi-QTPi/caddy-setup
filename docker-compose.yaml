@@ -1,0 +1,13 @@
+services:
+  caddy:
+    image: rev-proxy:<tag>
+    container_name: caddy
+    network_mode: host
+    restart: unless-stopped
+    
+    command: caddy run --config /etc/caddy/Caddyfile --resume
+    
+    volumes:
+      - ./caddy/Caddyfile:/etc/caddy/Caddyfile
+      - ./caddy/data:/data
+      - ./caddy/config:/config

@@ -1,0 +1,7 @@
+{
+    # Restrict admin API to secure interface and prevent public exposure
+    admin <admin-ip>:2019
+
+    layer4 {
+    }
+}
