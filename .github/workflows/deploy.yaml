@@ -3,6 +3,9 @@ name: Build and Push Caddy Docker Image
 on:
   push:
     branches: [ "main" ]
+    # The 'paths' filter ensures the workflow only runs when these specific files change
+    paths:
+      - 'Dockerfile'
 
 jobs:
   build:
